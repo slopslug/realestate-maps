@@ -1,0 +1,52 @@
+/* Main App Styles */
+.container {
+    background-color: rgb(217, 243, 240);
+    min-height: 100vh;
+}
+
+.container
+    nav.navbar
+    ul.navbar-nav
+    li.nav-item
+    a.active {
+    color: rgb(71, 71, 150);
+    font-weight: bold;
+}
+
+/* Card Styles */
+.card-header {
+    color: rgb(217, 243, 240);
+}
+
+.card-text {
+    text-align: justify;
+}
+
+.card-img-bottom {
+    max-height: 40vh;
+    width: auto;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+/* Form Styles */
+.form-container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Alert animations */
+.alert {
+    animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

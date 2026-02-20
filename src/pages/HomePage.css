@@ -1,0 +1,56 @@
+.start {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #1e3c72 100%);
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.start h1 {
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.text-shadow {
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+@media (min-width: 768px) {
+  .start {
+    min-height: calc(100vh - 4rem);
+  }
+}
+
+.start .btn {
+  width: 14rem;
+}
+
+.start .row {
+  margin-top: 60vh;
+}
+
+@media (max-width: 575px) {
+  .start .row .col-12 {
+    margin: 2vh 0;
+  }
+
+  .start .row {
+    margin-top: 35vh;
+  }
+
+  .start .row .btn {
+    min-width: 15rem;
+    font-size: 1rem;
+  }
+}
+
+.start .row .btn {
+  min-width: calc(100% - 4rem);
+  font-size: 1.7vw;
+}
+
+@media (max-width: 767px) {
+  .start .row .btn {
+    font-size: 1rem;
+  }
+}

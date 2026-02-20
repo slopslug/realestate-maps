@@ -1,0 +1,53 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+:root {
+    font-family:
+        system-ui, Avenir, Helvetica, Arial,
+        sans-serif;
+    line-height: 1.5;
+    font-weight: 400;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+#root {
+    min-height: 100vh;
+}
+
+.container {
+    background-color: rgb(217, 243, 240);
+    min-height: 100vh;
+}
+
+.container
+    nav.navbar
+    ul.navbar-nav
+    li.nav-item
+    a.active {
+    color: rgb(71, 71, 150);
+    font-weight: bold;
+}
+
+.card-header {
+    color: rgb(217, 243, 240);
+}
+
+.card-text {
+    text-align: justify;
+}
+
+.card-img-bottom {
+    max-height: 40vh;
+    width: auto;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.text-shadow {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
